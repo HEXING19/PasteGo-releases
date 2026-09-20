@@ -3,6 +3,25 @@
     <channel>
         <title>PasteGo</title>
         <item>
+            <title>0.1.22</title>
+            <pubDate>Sun, 20 Sep 2026 16:00:58 +0800</pubDate>
+            <sparkle:version>23</sparkle:version>
+            <sparkle:shortVersionString>0.1.22</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## PasteGo 0.1.22
+
+- 重新设计 OCR 结果窗口：原文与译文并排显示，待办区域可完整展开，Free 预览不再出现遮挡或重复容器。
+- OCR 结果窗口会在完成后 5 秒自动关闭，减少反复手动关闭窗口。
+- 新增设备端 OCR 翻译，可选择目标语言、复制译文，并在设置中控制自动翻译与自动复制。
+- 攟进 OCR 智能待办：添加、重复、失败状态更清楚，日期与提醒事项列表的反馈更完整。
+- 改进密码输入框启用安全输入时的 PasteGo 快捷键兼容性。
+- 优化剪贴板监听、截图导入、搜索刷新、存储清理和前台应用记录，降低后台资源占用。
+- 修复菜单栏模式下软件更新窗口的显示与置前问题。
+- 提供 Apple Silicon 与 Intel Mac 的 Universal 2 构建。
+]]></description>
+            <enclosure url="https://github.com/HEXING19/PasteGo-releases/releases/download/v0.1.22/PasteGo-0.1.22.zip" length="5005239" type="application/octet-stream" sparkle:edSignature="WTsF5VOzZNK3Y5HHWqSIqs29IACeuHBm05Cmj0kx80JOfCH1COx5TQl0te4lq7ImGF22Af3Mcg+sBU2tAglIBw=="/>
+        </item>
+        <item>
             <title>0.1.21</title>
             <pubDate>Sat, 05 Sep 2026 11:37:51 +0800</pubDate>
             <sparkle:version>22</sparkle:version>
@@ -134,19 +153,6 @@
 - 提供 Apple Silicon 与 Intel Mac 的 Universal 2 构建。
 ]]></description>
             <enclosure url="https://github.com/HEXING19/PasteGo-releases/releases/download/v0.1.13/PasteGo-0.1.13.zip" length="4036699" type="application/octet-stream" sparkle:edSignature="hPxvHI0FYAsAoTqJ5Biw/rp6AjT2Hxh4sz20LIvUZjJ2vxwKAIgReBLDWttBxSgS7wvaU0rzCaJLBQbEPqssBg=="/>
-        </item>
-        <item>
-            <title>0.1.12</title>
-            <pubDate>Mon, 10 Aug 2026 16:58:53 +0800</pubDate>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>0.1.12</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## PasteGo 0.1.12
-
-- 设置窗口默认以 700 × 500 px 打开，与可调整的最小尺寸一致。
-- 延续 0.1.11 的界面与本地化改进，并提供 Apple Silicon 与 Intel Mac 的 Universal 2 构建。
-]]></description>
-            <enclosure url="https://github.com/HEXING19/PasteGo-releases/releases/download/v0.1.12/PasteGo-0.1.12.zip" length="4020902" type="application/octet-stream" sparkle:edSignature="eXFqurVb6E7Rr4hfG454yZdwkjrcdS7Fg0hCU2RzPJ1V4yWmneHWXbgB0HIDIfyfvyFhPwVw7RgmbIKg0HkTAw=="/>
         </item>
     </channel>
 </rss>
