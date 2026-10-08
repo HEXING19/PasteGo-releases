@@ -3,6 +3,25 @@
     <channel>
         <title>PasteGo</title>
         <item>
+            <title>0.1.23</title>
+            <pubDate>Thu, 08 Oct 2026 09:39:43 +0800</pubDate>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>0.1.23</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## PasteGo 0.1.23
+
+- 优化 OCR 结果窗口，统一为 780 × 540 的紧凑尺寸，保留原文与待办双栏及翻译展开功能。
+- 待确认事项支持编辑标题、日期、时间和提醒事项列表，并高亮对应原文；已添加区域展示全部待办及时间，多项内容支持滚动查看。
+- 完善单项和整批撤销、重试与忽略操作；编辑原文后保留已添加记录和手动修改，避免重复自动添加。
+- 对“上午”“月底”等缺少明确时间的事项要求确认；OCR 质量分数为零或无效时不再自动添加。
+- 检测到待办时保留结果窗口，便于查看与处理；没有待办时继续支持自动关闭。
+- 快捷搜索新增全部、文本、图片筛选，保留筛选状态并改善键盘操作。
+- 收齐此前本地的 OCR 翻译、快捷键兼容性、后台资源优化及更新窗口修复。
+- 提供 Apple Silicon 与 Intel Mac 的 Universal 2 构建。安装包使用临时签名，未进行 Apple 公证。
+]]></description>
+            <enclosure url="https://github.com/HEXING19/PasteGo-releases/releases/download/v0.1.23/PasteGo-0.1.23.zip" length="5341427" type="application/octet-stream" sparkle:edSignature="jyHTfwuYBvm/COpuNQes9yOF5taopzNkG9GDIIEAr0aNRSfa9t+mlYgqhWfIe/QKSpPKNoMnoVHGnvKjgkZWDg=="/>
+        </item>
+        <item>
             <title>0.1.22</title>
             <pubDate>Sun, 20 Sep 2026 16:00:58 +0800</pubDate>
             <sparkle:version>23</sparkle:version>
@@ -139,20 +158,6 @@
 - 提供 Apple Silicon 与 Intel Mac 的 Universal 2 构建。
 ]]></description>
             <enclosure url="https://github.com/HEXING19/PasteGo-releases/releases/download/v0.1.14/PasteGo-0.1.14.zip" length="4074918" type="application/octet-stream" sparkle:edSignature="fM+CjqZlPAj+koH1J4VY5QUmnj+d9uLgskzu+O9TePjOVsSzTfHf1rkGyohZklHo8iO+Ij0uYtH4Jwqac/+DAA=="/>
-        </item>
-        <item>
-            <title>0.1.13</title>
-            <pubDate>Mon, 10 Aug 2026 17:21:47 +0800</pubDate>
-            <sparkle:version>14</sparkle:version>
-            <sparkle:shortVersionString>0.1.13</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## PasteGo 0.1.13
-
-- 软件更新在下载完成后，现以 PasteGo 统一的动态玻璃窗口展示“安装并重新启动”，不再显示 Sparkle 默认深色界面。
-- 更新确认窗口与设置、下载和更新详情页复用相同的背景、按钮、Logo 与中英文文案。
-- 提供 Apple Silicon 与 Intel Mac 的 Universal 2 构建。
-]]></description>
-            <enclosure url="https://github.com/HEXING19/PasteGo-releases/releases/download/v0.1.13/PasteGo-0.1.13.zip" length="4036699" type="application/octet-stream" sparkle:edSignature="hPxvHI0FYAsAoTqJ5Biw/rp6AjT2Hxh4sz20LIvUZjJ2vxwKAIgReBLDWttBxSgS7wvaU0rzCaJLBQbEPqssBg=="/>
         </item>
     </channel>
 </rss>
