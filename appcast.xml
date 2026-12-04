@@ -3,6 +3,23 @@
     <channel>
         <title>PasteGo</title>
         <item>
+            <title>0.1.24</title>
+            <pubDate>Fri, 04 Dec 2026 19:12:03 +0800</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>0.1.24</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## PasteGo 0.1.24
+
+- 新增独立翻译窗口。按 ⌃⌥T 可框选屏幕文字或打开输入窗口，使用 Apple 本地翻译引擎生成译文。通用与翻译设置共用同一快捷键，升级时优先保留已有绑定。
+- 本地 OCR 继续使用 ⌃⌥O。识别结果、原图和待办复核集中在 OCR 窗口，紧凑窗口可完整显示更多行原文。
+- 主弹窗、设置和软件更新窗口统一采用深空石墨毛玻璃外观与 A1 图标。剪贴板支持磨砂右键菜单和窗口内快捷预览。
+- 设置中心整理为通用、存储与隐私、OCR、翻译、订阅五页，统一设置行与按钮尺寸。
+
+支持 Apple Silicon 与 Intel Mac，最低系统为 macOS 14，系统翻译需要 macOS 15 或更高版本。应用采用 ad-hoc 签名，未进行 Apple 公证；自动更新包使用 Sparkle Ed25519 签名。
+]]></description>
+            <enclosure url="https://github.com/HEXING19/PasteGo-releases/releases/download/v0.1.24/PasteGo-0.1.24.zip" length="5811712" type="application/octet-stream" sparkle:edSignature="arwqJ8Nq0eJoMp2N1XwJvZ7pk5RftXD6ckbNpVEDXZKASQeH9M00nBvtQyvbxc0u6XGmDvO26pT8MmWmZkX2Dg=="/>
+        </item>
+        <item>
             <title>0.1.23</title>
             <pubDate>Thu, 08 Oct 2026 09:39:43 +0800</pubDate>
             <sparkle:version>24</sparkle:version>
@@ -144,20 +161,6 @@
 - 提供 Apple Silicon 与 Intel Mac 的 Universal 2 构建。
 ]]></description>
             <enclosure url="https://github.com/HEXING19/PasteGo-releases/releases/download/v0.1.15/PasteGo-0.1.15.zip" length="4074941" type="application/octet-stream" sparkle:edSignature="eaYe39s5JpbnJ3DZLFg2Si9XUrkNocsQD8p2W2D3WAgZ+oyw+qbN5qADNenUyZ3Sz+c0kMe7RffOgonWIF83CA=="/>
-        </item>
-        <item>
-            <title>0.1.14</title>
-            <pubDate>Mon, 10 Aug 2026 17:31:45 +0800</pubDate>
-            <sparkle:version>15</sparkle:version>
-            <sparkle:shortVersionString>0.1.14</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## PasteGo 0.1.14
-
-- 设置页的所有按钮现在完整响应其可见控件范围，主题、语言、刷新、删除、清空和快捷键操作不再只能点击文字或图标。
-- 纯图标操作使用更明确的 32 × 32 px 命中区；玻璃按钮与下拉菜单标签保持统一的可点外观。
-- 提供 Apple Silicon 与 Intel Mac 的 Universal 2 构建。
-]]></description>
-            <enclosure url="https://github.com/HEXING19/PasteGo-releases/releases/download/v0.1.14/PasteGo-0.1.14.zip" length="4074918" type="application/octet-stream" sparkle:edSignature="fM+CjqZlPAj+koH1J4VY5QUmnj+d9uLgskzu+O9TePjOVsSzTfHf1rkGyohZklHo8iO+Ij0uYtH4Jwqac/+DAA=="/>
         </item>
     </channel>
 </rss>
