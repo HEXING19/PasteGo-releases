@@ -3,6 +3,22 @@
     <channel>
         <title>PasteGo</title>
         <item>
+            <title>0.1.26</title>
+            <pubDate>Sat, 05 Dec 2026 11:03:09 +0800</pubDate>
+            <sparkle:version>27</sparkle:version>
+            <sparkle:shortVersionString>0.1.26</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## PasteGo 0.1.26
+
+- 统一设置、文字识别和独立翻译的窗口标题栏，调整搜索和设置界面文案。
+- 文字识别结果窗口区分自动复制成功、复制失败和编辑后待复制的状态，复制失败时可直接重试。
+- 更新窗口会显示下载进度，下载完成后提示安装。安装完成后，PasteGo 会自动重新打开。
+
+支持 Apple Silicon 和 Intel Mac，最低系统要求为 macOS 14。系统翻译需要 macOS 15 或更高版本。应用采用 ad-hoc 签名，尚未经过 Apple 公证。自动更新包使用 Sparkle Ed25519 签名。
+]]></description>
+            <enclosure url="https://github.com/HEXING19/PasteGo-releases/releases/download/v0.1.26/PasteGo-0.1.26.zip" length="5838491" type="application/octet-stream" sparkle:edSignature="EktCzHNJQY09QGhNjmcOBPtD3okXQWNaTWAOz/7GKD/2tLIR7CG0Aym56C7VOBvb6U9glM66PiFqWvLWZQAPCg=="/>
+        </item>
+        <item>
             <title>0.1.25</title>
             <pubDate>Sat, 05 Dec 2026 08:57:20 +0800</pubDate>
             <sparkle:version>26</sparkle:version>
@@ -153,20 +169,6 @@
 - 提供 Apple Silicon 与 Intel Mac 的 Universal 2 构建。
 ]]></description>
             <enclosure url="https://github.com/HEXING19/PasteGo-releases/releases/download/v0.1.17/PasteGo-0.1.17.zip" length="4127103" type="application/octet-stream" sparkle:edSignature="sZXxud6iDA+kIprycq/VCPhQR2NYU0zFtBKec+9v1Hg/ECxthQYXwdECMtQVZobNbLyH+LBAWBiRilzQz55PAw=="/>
-        </item>
-        <item>
-            <title>0.1.16</title>
-            <pubDate>Mon, 10 Aug 2026 18:13:48 +0800</pubDate>
-            <sparkle:version>17</sparkle:version>
-            <sparkle:shortVersionString>0.1.16</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## PasteGo 0.1.16
-
-- 移除更新窗口次要操作按钮内部重复出现的 macOS 实心按钮底色，恢复统一的单层玻璃外观。
-- 同步修正所有使用共享玻璃按钮样式的界面，包括“取消”“稍后提醒”“跳过此版本”和设置页相关操作。
-- 提供 Apple Silicon 与 Intel Mac 的 Universal 2 构建。
-]]></description>
-            <enclosure url="https://github.com/HEXING19/PasteGo-releases/releases/download/v0.1.16/PasteGo-0.1.16.zip" length="4089776" type="application/octet-stream" sparkle:edSignature="nqhlsQPpuZ5KIQ+klO3722X09f1hdihSXz2i5+zyNeg9XgOgOqK8drVTo7CPCsO89vLVXcW1TzGV49TtX4z0AA=="/>
         </item>
     </channel>
 </rss>
