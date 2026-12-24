@@ -3,6 +3,23 @@
     <channel>
         <title>PasteGo</title>
         <item>
+            <title>0.1.29</title>
+            <pubDate>Thu, 24 Dec 2026 10:47:46 +0800</pubDate>
+            <link>https://github.com/HEXING19/PasteGo-releases/releases/tag/v0.1.29</link>
+            <sparkle:version>30</sparkle:version>
+            <sparkle:shortVersionString>0.1.29</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# PasteGo 0.1.29
+
+- 优化双击粘贴和快捷键复制图片时的响应速度。PNG、JPEG 和 TIFF 直接使用原始数据，HEIC 在后台转为 PNG。
+- 浏览超大截图时优先加载已有缩略图，减少内存占用。复制时仍使用原图。
+- 修复从历史记录复制内容后可能重复入库的问题。读取图片失败时保留剪贴板原有内容。
+
+适用于 macOS 14 或更新版本，支持 Apple Silicon 和 Intel。应用采用 ad-hoc 签名，未进行 Apple 公证。
+]]></description>
+            <enclosure url="https://github.com/HEXING19/PasteGo-releases/releases/download/v0.1.29/PasteGo-0.1.29.zip" length="5851602" type="application/octet-stream" sparkle:edSignature="dzTUZV+yrQ+MOySCGhnCQyN8kPwooIsK7oytYI3jM/2Grt9L0bdDXRhWfMtMeC4xJOZ9Yq7wluylpZsYNYygCg=="/>
+        </item>
+        <item>
             <title>0.1.28</title>
             <pubDate>Sat, 05 Dec 2026 16:28:08 +0800</pubDate>
             <sparkle:version>29</sparkle:version>
@@ -147,22 +164,6 @@
 - 提供 Apple Silicon 与 Intel Mac 的 Universal 2 构建。
 ]]></description>
             <enclosure url="https://github.com/HEXING19/PasteGo-releases/releases/download/v0.1.20/PasteGo-0.1.20.zip" length="4705697" type="application/octet-stream" sparkle:edSignature="OyikJ7sHsFgnA7wqqfxBK/GWwMz2HsoSUcG6Fg6uBzLhoMYT+pYpXfZmsoPYL0k90u/A0e5kR8lMBQqB8djlBw=="/>
-        </item>
-        <item>
-            <title>0.1.19</title>
-            <pubDate>Sat, 29 Aug 2026 09:19:04 +0800</pubDate>
-            <sparkle:version>20</sparkle:version>
-            <sparkle:shortVersionString>0.1.19</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## PasteGo 0.1.19
-
-- 全面升级本地 OCR 待办分析：可将一张截图中的多项任务分段识别，并结合文字置信度、行动意图和日期信息分别判断。
-- 日期和时间解析现支持相对日期、星期、月末及明确日期；含糊、过期或低置信度内容仅提示确认，不会自动创建提醒。
-- 增加提醒事项列表选择、重复检查、撤销和本地加密纠错学习；Free 与 Pro 状态的 OCR 界面均已完善中英文和深浅色适配。
-- 修复“明天”等相对日期被系统日期识别器错误偏移的问题。
-- 提供 Apple Silicon 与 Intel Mac 的 Universal 2 构建。
-]]></description>
-            <enclosure url="https://github.com/HEXING19/PasteGo-releases/releases/download/v0.1.19/PasteGo-0.1.19.zip" length="4705474" type="application/octet-stream" sparkle:edSignature="icezBhKszZeSV92ahtlOohvf+sDuFMNBHy+J7euZFColAbHxUBkB3nz40YGuQumlz2he+tp1GmKcINH9Wj5AAQ=="/>
         </item>
     </channel>
 </rss>
